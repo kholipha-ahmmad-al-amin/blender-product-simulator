@@ -1,0 +1,17 @@
+{
+  "number": 355,
+  "name": "blender-product-simulator",
+  "title": "Blender Product Simulator",
+  "niche": "procedural product visualization",
+  "target_user": "3D learners",
+  "primary_skill": "Blender",
+  "secondary_skills": "Simulator, validation, documentation, privacy-aware sample data",
+  "stack": "design",
+  "kind": "design",
+  "workflow": "compare scenarios under explicit assumptions for procedural product visualization.",
+  "input_data": "scenario parameters",
+  "expected_output": "scenario table and chart",
+  "uniqueness": "Domain blender-product addresses procedural product visualization; workflow simulator uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 36,
+  "workflow_index": 5
+}
